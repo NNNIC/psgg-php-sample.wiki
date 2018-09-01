@@ -8,12 +8,15 @@
 
 ## Step explanation
 
-1. Copy reference to  "c:\hoge" folder.
+1. Copy "psgg-php-sample/reference/*.*" to  "c:\hoge" folder.
 2. Run "SYN-G-GEN".
-3. Select "Create a state machine".
-4. Select "PHP Starter kit"
-5. Set the document folder to "C:\hoge".
-6. Set the source folder to "C:\hoge".
-7. 
+3. Select "Create a new state machine".
+>　(1) Select "PHP Starter kit"<br>
+>　(2) Input "Test" as state machine prefix.<br>
+>　(3) Set the document folder to "C:\hoge".<br>
+>　(4) Set the source folder to "C:\hoge".<br>
+>　(5) Set YES to copy the manager file.<br>
+>　(6) Select "Create" button.<br>
+4. 
  
 
