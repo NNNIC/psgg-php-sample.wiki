@@ -22,6 +22,9 @@
 4. Check the initial Environment.
 >  Double click "copy2xampp.bat"
 >> the web browser shows Today's date with no error.
-5. 
+5. Create a new state and input 'echo "Hello!"; ' in the "init" cell.
+> Convert the chart to the source file then double click "copy2xampp.bat"
+>> the web browser shows "Hello!" with no error.
+
  
 
