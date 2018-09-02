@@ -25,6 +25,9 @@
 5. Create a new state and input 'echo "Hello!"; ' in the "init" cell.
 > Convert the chart to the source file then double click "copy2xampp.bat"
 >> the web browser shows "Hello!" with no error.
-
+6. Create a new state and input the below in the "init" cell.
+<pre>
+$this->m_bYesNo = time() % 2 == 0;
+</pre>
  
 
