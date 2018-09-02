@@ -5,6 +5,8 @@
 - Windows 10
 - SYN-G-GEN
 - xampp (installed to c:\xampp)
+> start "Appache".
+  
 
 ## Step explanation
 
@@ -17,6 +19,9 @@
 >　(4) Set the source folder to "C:\hoge".<br>
 >　(5) Set YES to copy the manager file.<br>
 >　(6) Select "Create" button.<br>
-4. 
+4. Check the initial Environment.
+>  Double click "copy2xampp.bat"
+>> the web browser shows Today's date with no error.
+5. 
  
 
