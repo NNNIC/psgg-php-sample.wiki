@@ -32,6 +32,6 @@ $this->m_bYesNo = time() % 2 == 0;
 > Add "br_YES" and "br_NO" then create states respectively as below chart.
 ![chart](https://github.com/NNNIC/psgg-php-sample/raw/master/wiki/yesno-c.PNG)
 7. Convert and execute.
-![](https://github.com/NNNIC/psgg-php-sample/raw/master/wiki/yesno-y.png) 
-or
-![](https://github.com/NNNIC/psgg-php-sample/raw/master/wiki/yesno-n.png)
+![](https://github.com/NNNIC/psgg-php-sample/raw/master/wiki/yesno-y.png) <br>
+or <br>
+![](https://github.com/NNNIC/psgg-php-sample/raw/master/wiki/yesno-n.png) <br>
