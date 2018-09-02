@@ -29,5 +29,5 @@
 <pre>
 $this->m_bYesNo = time() % 2 == 0;
 </pre>
- 
+> Add "br_YES" and "br_NO" then create states respectively as below chart.
 
